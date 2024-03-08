@@ -21,3 +21,10 @@ foreach ($contact in $contacts) {
 #Desconecta al usuario de Exchange Online
 Disconnect-ExchangeOnline -Confirm:$false
 ```
+
+Copia el siguiente ejemplo para que te puedas guiar sobre como crear el archivo CSV que tienes que subir siguiendo el formato
+```Name,Email,Company
+Jorge Neponuceno,jnepomuceno@cws.com,Cloudworks
+Mariana Millan,mmillan@cws.com,CloudWorks
+```
+Con ese script podrás poblar rápidamente tu tenant con los datos de los contactos que tu desees agregar.
