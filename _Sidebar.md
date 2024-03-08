@@ -1,5 +1,4 @@
 # Administración de Tenent Office 365
 
 * [Home](https://github.com/ESabanitas/PowerShell/wiki)
-* [Sección 2](#sección-2)
-* [Sección 3](#sección-3)
+* [Operaciones con usuarios](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-en-usuarios)
