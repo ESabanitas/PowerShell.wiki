@@ -12,7 +12,7 @@ Import-Module  AzureAD
 Connect-MSolService
 
 #Ruta de los archivos para importar y para exportar
-Import-Csv -Path C:\O365App\altausuarios\archivo.csv | foreach {New-MsolUser -DisplayName $_.DisplayName -FirstName $_.FirstName -LastName $_.LastName -UserPrincipalName $_.UserPrincipalName -UsageLocation $_.UsageLocation -LicenseAssignment $_.AccountSkuId -Password "P455w.rd1" -ForceChangePassword $false} | Export-Csv -Path C:\O365App\resultadosusaurios.csv
+Import-Csv -Path [RUTA DONDE SE ENCUENTRA EL ARCHIVO] | foreach {New-MsolUser -DisplayName $_.DisplayName -FirstName $_.FirstName -LastName $_.LastName -UserPrincipalName $_.UserPrincipalName -UsageLocation $_.UsageLocation -LicenseAssignment $_.AccountSkuId -Password "[CONTRASEÑA]" -ForceChangePassword $false} | Export-Csv -Path [RUTA DONDE SE EXPORTARA EL ARCHIVO]
 
 #Desconectarte de la sesión.
 Disconnect-AzureAD
@@ -32,7 +32,7 @@ Install-Module -Name AzureAD
 Import-Module  AzureAD
 
 #Ruta de los archivos para importar y para exportar
-Import-Csv -Path C:\O365App\altausuarios\archivo.csv | foreach {New-MsolUser -DisplayName $_.DisplayName -FirstName $_.FirstName -LastName $_.LastName -UserPrincipalName $_.UserPrincipalName -UsageLocation $_.UsageLocation -LicenseAssignment $_.AccountSkuId } | Export-Csv -Path C:\O365App\altausuarios\Resultados.csv
+Import-Csv -Path [RUTA DONDE SE ENCUENTRA EL ARCHIVO] | foreach {New-MsolUser -DisplayName $_.DisplayName -FirstName $_.FirstName -LastName $_.LastName -UserPrincipalName $_.UserPrincipalName -UsageLocation $_.UsageLocation -LicenseAssignment $_.AccountSkuId } | Export-Csv -Path [RUTA DONDE SE EXPORTARA EL ARCHIVO]
 ```
 ***
 
@@ -45,7 +45,7 @@ Import-Module ExchangeOnlineManagement
 Connect-ExchangeOnline -Credential (Get-Credential)
 
 #Define la ruta del archivo CSV que contiene los detalles de los contactos.
-$filePath = "C:\O365App\altacontactos\contactos.csv"
+$filePath = [RUTA DONDE SE ENCUENTRA EL ARCHIVO] #Debe de ir entre comillas
 
 #Se va a leer el archivo CSV y crea los contactos
 $contacts = Import-Csv $filePath
