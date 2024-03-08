@@ -1,5 +1,27 @@
 Descubre cómo simplificar la administración de usuarios en Office 365 con nuestros scripts. Estas herramientas te permiten gestionar fácilmente los usuarios dentro de tu tenant, agilizando tareas como la creación, modificación y eliminación de cuentas. Con nuestra colección de scripts, podrás optimizar tu flujo de trabajo y garantizar una gestión eficiente de usuarios en Office 365. Simplifica tu administración y maximiza la productividad de tu equipo con nuestras soluciones automatizadas.
 
+## Alta de Usuarios
+```powershell
+#Instalación del módulo de AzureAD
+Install-Module -Name AzureAD
+
+#Importar el módulo de AzureAD
+Import-Module  AzureAD
+
+#Importar el módulo de AzureAD
+Connect-MSolService
+
+#Ruta de los archivos para importar y para exportar
+Import-Csv -Path C:\O365App\altausuarios\archivo.csv | foreach {New-MsolUser -DisplayName $_.DisplayName -FirstName $_.FirstName -LastName $_.LastName -UserPrincipalName $_.UserPrincipalName -UsageLocation $_.UsageLocation -LicenseAssignment $_.AccountSkuId -Password "P455w.rd1" -ForceChangePassword $false} | Export-Csv -Path C:\O365App\resultadosusaurios.csv
+
+#Desconectarte de la sesión.
+Disconnect-AzureAD
+```
+Copia el siguiente ejemplo para que te puedas guiar sobre como crear el archivo CSV que tienes que subir siguiendo el formato.
+```
+UserPrincipalName,FirstName,LastName,DisplayName,UsageLocation,AccountSkuId
+EdgarS@M365B412894.onmicrosoft.com,Edgar,Sabanero,Edgar Sabanero,US,M365B412894:SPB
+```
 
 ## Alta de contactos
 ```powershell
