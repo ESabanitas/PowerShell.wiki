@@ -3,21 +3,21 @@ Descubre cómo simplificar la administración de usuarios en Office 365 con nues
 
 ## Alta de contactos
 ```powershell
-#Import Exchange Online module
+#Importa el módulo de Exchange Online
 Import-Module ExchangeOnlineManagement
 
-#Connect to Exchange Online using admin credentials
+#Conecta Exchange Online usando las credenciales del administrador
 Connect-ExchangeOnline -Credential (Get-Credential)
 
-#Define the path of CSV file containing contact details
+#Define la ruta del archivo CSV que contiene los detalles de los contactos.
 $filePath = "C:\O365App\altacontactos\contactos.csv"
 
-#Import CSV file and create contacts
+#Se va a leer el archivo CSV y crea los contactos
 $contacts = Import-Csv $filePath
 foreach ($contact in $contacts) {
     New-MailContact -Name $contact.Name -ExternalEmailAddress $contact.Email
 }
 
-#Disconnect from Exchange Online
+#Desconecta al usuario de Exchange Online
 Disconnect-ExchangeOnline -Confirm:$false
 ```
