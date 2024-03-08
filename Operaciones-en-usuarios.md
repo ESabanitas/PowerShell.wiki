@@ -24,7 +24,7 @@ EdgarS@M365B412894.onmicrosoft.com,Edgar,Sabanero,Edgar Sabanero,US,M365B412894:
 ```
 ***
 ## Cambiar Contraseña a los Usuarios
-```
+```powershell
 #Instalación del módulo de AzureAD
 Install-Module -Name AzureAD
 
