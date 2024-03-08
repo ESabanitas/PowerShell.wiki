@@ -2,7 +2,7 @@ Descubre cómo simplificar la administración de usuarios en Office 365 con nues
 
 
 ## Alta de contactos
-```
+```powershell
 #Import Exchange Online module
 Import-Module ExchangeOnlineManagement
 
