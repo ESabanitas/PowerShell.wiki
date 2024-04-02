@@ -1,6 +1,6 @@
 # Administración de Tenant Office 365
 
 * [Home](https://github.com/ESabanitas/PowerShell/wiki)
-[Operaciones con usuarios](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-en-usuarios)
+* * [Operaciones con usuarios](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-en-usuarios)
 * [Cambiar Contraseña](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-en-usuarios#cambiar-contrase%C3%B1a-a-los-usuarios)
 
