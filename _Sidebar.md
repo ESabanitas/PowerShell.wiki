@@ -5,5 +5,5 @@
   * [Alta de Usuarios](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-en-usuarios#alta-de-usuarios)
   * [Cambiar Contraseña](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-en-usuarios#cambiar-contrase%C3%B1a-a-los-usuarios)
   * [Alta de Contactos](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-en-usuarios#alta-de-contactos)
-
+* [Reportes](https://github.com/ESabanitas/PowerShell/wiki/Reportes)
 
