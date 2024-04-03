@@ -9,4 +9,7 @@
   * [Alta de Contactos](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-con-Contactos#alta-de-contactos)
   * [Eliminación de Contactos](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-con-Contactos#eliminaci%C3%B3n-de-contactos)
 * [Reportes](https://github.com/ESabanitas/PowerShell/wiki/Reportes)
+  * [Tamaño de buzón](https://github.com/ESabanitas/PowerShell/wiki/Reportes#obtener-reporte-de-tama%C3%B1o-de-los-buzones)
+
+
 
