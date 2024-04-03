@@ -57,7 +57,8 @@ foreach ($user in $users) {
 Disconnect-MsolService
 ```
 Copia el siguiente ejemplo para que te puedas guiar sobre como crear el archivo CSV que tienes que importar, siguiendo el formato
-```UserPrincipalName
+```
+UserPrincipalName
 IrvinS@M365B412894.OnMicrosoft.com
 HenriettaM@M365B412894.OnMicrosoft.com
 IsaiahL@M365B412894.OnMicrosoft.com
@@ -88,7 +89,8 @@ Disconnect-ExchangeOnline -Confirm:$false
 ```
 
 Copia el siguiente ejemplo para que te puedas guiar sobre como crear el archivo CSV que tienes que subir siguiendo el formato
-```Name,Email,Company
+```
+Name,Email,Company
 Jorge Neponuceno,jnepomuceno@cws.com,Cloudworks
 Mariana Millan,mmillan@cws.com,CloudWorks
 ```
