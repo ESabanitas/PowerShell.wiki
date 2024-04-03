@@ -100,7 +100,8 @@ Disconnect-ExchangeOnline
 ```
 
 Copia el siguiente ejemplo para que te puedas guiar sobre como crear el archivo CSV que tienes que subir siguiendo el formato
-```EmailAddresses
+```
+EmailAddresses
 esantillan@cws.com
 ```
 Con ese script podrás eliminar rápidamente tu tenant los contactos que ya no se requieran para tus usuarios.
