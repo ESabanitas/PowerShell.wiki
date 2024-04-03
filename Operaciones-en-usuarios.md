@@ -34,6 +34,8 @@ Import-Module  AzureAD
 #Ruta de los archivos para importar y para exportar
 Import-Csv -Path [RUTA DONDE SE ENCUENTRA EL ARCHIVO] | foreach {New-MsolUser -DisplayName $_.DisplayName -FirstName $_.FirstName -LastName $_.LastName -UserPrincipalName $_.UserPrincipalName -UsageLocation $_.UsageLocation -LicenseAssignment $_.AccountSkuId } | Export-Csv -Path [RUTA DONDE SE EXPORTARA EL ARCHIVO]
 ```
+## FALTA EJEMPLO DE ARCHIVO QUE SE VA A IMPORTAR.
+
 ***
 
 ## Alta de contactos
