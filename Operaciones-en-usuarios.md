@@ -37,6 +37,26 @@ Import-Csv -Path [RUTA DONDE SE ENCUENTRA EL ARCHIVO] | foreach {New-MsolUser -D
 ## FALTA EJEMPLO DE ARCHIVO QUE SE VA A IMPORTAR.
 
 ***
+## Eliminar usuarios
+```powershell
+# Conectar al Azure AD
+Connect-MsolService
+
+# Ruta del archivo CSV que contiene los usuarios a eliminar.
+$csvPath = "C:\O365App\eliminacionusuarios\usuariosaeliminar.csv"
+
+# Leer los UserPrincipalNames del archivo CSV
+$users = Import-Csv -Path $csvPath | Select-Object -ExpandProperty UserPrincipalName
+
+# Eliminar cada usuario de Office 365
+foreach ($user in $users) {
+    Remove-MsolUser -UserPrincipalName $user
+}
+
+# Desconectarse del Azure AD
+Disconnect-MsolService
+```
+***
 
 ## Alta de contactos
 ```powershell
