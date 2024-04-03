@@ -56,6 +56,14 @@ foreach ($user in $users) {
 # Desconectarse del Azure AD
 Disconnect-MsolService
 ```
+Copia el siguiente ejemplo para que te puedas guiar sobre como crear el archivo CSV que tienes que importar, siguiendo el formato
+```UserPrincipalName
+IrvinS@M365B412894.OnMicrosoft.com
+HenriettaM@M365B412894.OnMicrosoft.com
+IsaiahL@M365B412894.OnMicrosoft.com
+```
+Con ese script podrás eliminar a los usuarios rápidamente tu tenant.
+
 ***
 
 ## Alta de contactos
