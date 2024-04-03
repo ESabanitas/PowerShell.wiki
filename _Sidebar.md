@@ -3,6 +3,7 @@
 * [Home](https://github.com/ESabanitas/PowerShell/wiki)
 * [Operaciones con usuarios](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-en-usuarios)
   * [Alta de Usuarios](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-en-usuarios#alta-de-usuarios)
+  * [Eliminación de Usuarios](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-en-usuarios#eliminar-usuarios)
   * [Cambiar Contraseña](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-en-usuarios#cambiar-contrase%C3%B1a-a-los-usuarios)
   * [Alta de Contactos](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-en-usuarios#alta-de-contactos)
   * [Eliminación de Contactos](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-en-usuarios#eliminaci%C3%B3n-de-contactos)
