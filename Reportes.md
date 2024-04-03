@@ -174,7 +174,7 @@ Function main()
 ```
 
 Ejemplo de información que va a regresar con el script.
-`
+```
 "Display Name","User Principal Name","Mailbox Type","Primary SMTP Address","Item Count","Total Size","Total Size (Bytes)","Archive Status","Deleted Item Count","Deleted Item Size","Issue Warning Quota","Prohibit Send Quota","Prohibit send Receive Quota"
 "Adele Vance","AdeleV@M365x33494672.OnMicrosoft.com","UserMailbox","AdeleV@M365x33494672.OnMicrosoft.com","70","3.938 MB ","4129412","Active","73","468.9 KB (480,126 bytes)","98 GB ","99 GB ","100 GB "
-`
+```
