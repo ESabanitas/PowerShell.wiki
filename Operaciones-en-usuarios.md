@@ -37,7 +37,7 @@ Import-Csv -Path [RUTA DONDE SE ENCUENTRA EL ARCHIVO] | foreach {New-MsolUser -D
 ## FALTA EJEMPLO DE ARCHIVO QUE SE VA A IMPORTAR.
 
 ***
-## Eliminar usuarios
+## Eliminación de usuarios
 ```powershell
 # Conectar al Azure AD
 Connect-MsolService
