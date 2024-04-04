@@ -317,7 +317,7 @@ else
 }
 CloseConnection
 ```
-
+Este es un ejemplo de la salida de información que obtendrás con el script.
 ```
 "UserPrincipalName","DisplayName","SigninStatus","LastLogonTime","CreationTime","InactiveDays","MailboxType","AssignedLicenses","Roles"
 "DebraB@M365x33494672.OnMicrosoft.com","Debra Berger","Allowed","6/20/2023 8:12:07 AM","5/24/2023 10:37:10 AM","0","UserMailbox","Enterprise E5 (with Audio Conferencing)","No roles"
