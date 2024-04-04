@@ -15,5 +15,6 @@
   * [MFA](https://github.com/ESabanitas/PowerShell/wiki/Reportes#reporte-de-mfa)
   * [Roles de Usuarios](https://github.com/ESabanitas/PowerShell/wiki/Reportes#reporte-de-roles-del-usuario) 
   * [Roles de Administrador](https://github.com/ESabanitas/PowerShell/wiki/Reportes#reporte-de-roles-de-administrador)
+  * [Último Inicio de Sesión](https://github.com/ESabanitas/PowerShell/wiki/Reporte-de-%C3%9Altimo-Inicio-de-Sesi%C3%B3n)
 ***
 * [Comandos mas usados](https://github.com/ESabanitas/PowerShell/wiki/Comandos-mas-usados)
