@@ -1,4 +1,4 @@
-## Con este script podrás obtener un reporte del último inicio de sesión de cada uno de los usuarios creados en el tenant.
+Con este script podrás obtener un reporte del último inicio de sesión de cada uno de los usuarios creados en el tenant.
 
 ***
 
