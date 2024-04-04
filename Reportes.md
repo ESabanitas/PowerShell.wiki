@@ -215,7 +215,7 @@ foreach ($user in $users) {
 }
 
 # Exportar el reporte a un archivo CSV
-$report | Export-Csv -Path "[RUTA DEL ARCHIVO CSV]" -NoTypeInformation
+$report | Export-Csv -Path "<RUTA DEL ARCHIVO CSV>" -NoTypeInformation
 ```
 Ejemplo de la información que va a generar el script
 ```
