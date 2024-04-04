@@ -13,7 +13,7 @@
 * [Reportes](https://github.com/ESabanitas/PowerShell/wiki/Reportes)
   * [Tamaño de buzón](https://github.com/ESabanitas/PowerShell/wiki/Reportes#obtener-reporte-de-tama%C3%B1o-de-los-buzones)
   * [MFA](https://github.com/ESabanitas/PowerShell/wiki/Reportes#reporte-de-mfa)
-
-
+  * [Roles de Usuarios] 
+  * [Roles de Administrador]
 
 
