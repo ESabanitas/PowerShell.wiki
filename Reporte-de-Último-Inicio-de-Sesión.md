@@ -2,6 +2,8 @@ Con este script podrás obtener un reporte del último inicio de sesión de cada
 
 El script requiere de un archivo de texto en donde se obtiene el nombre descriptivo del plan de licencia. [DESCARGALO!](https://github.com/ESabanitas/PowerShell/blob/Principal/LicenseFriendlyName.txt)
 
+Una vez que ejecutes el script este te generara un archivo con el nombre LastLogonTimeReport_2024-Jun-20-Tue 05-59-05 PM.csv, este nombre lo puedes adaptar a tus necesidades.
+
 ***
 
 ```powershell
