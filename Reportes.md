@@ -178,3 +178,48 @@ Ejemplo de información que va a regresar con el script.
 "Display Name","User Principal Name","Mailbox Type","Primary SMTP Address","Item Count","Total Size","Total Size (Bytes)","Archive Status","Deleted Item Count","Deleted Item Size","Issue Warning Quota","Prohibit Send Quota","Prohibit send Receive Quota"
 "Adele Vance","AdeleV@M365x33494672.OnMicrosoft.com","UserMailbox","AdeleV@M365x33494672.OnMicrosoft.com","70","3.938 MB ","4129412","Active","73","468.9 KB (480,126 bytes)","98 GB ","99 GB ","100 GB "
 ```
+
+## Reporte de MFA
+
+```powershell
+# Instalar el módulo MSOnline si no está instalado
+if (-not (Get-Module -Name MSOnline -ErrorAction SilentlyContinue)) {
+    Install-Module -Name MSOnline -Force
+}
+
+# Conectar a MSOnline
+Connect-MsolService
+
+# Obtener la configuración de MFA para todos los usuarios
+$users = Get-MsolUser -All
+$report = @()
+
+foreach ($user in $users) {
+    $userPrincipalName = $user.UserPrincipalName
+
+    # Obtener el estado de MFA
+    $mfaStatus = if ($user.StrongAuthenticationRequirements.State -eq "Enabled") { "Enabled" } else { "Disabled" }
+
+    # Obtener los métodos de MFA configurados
+    $mfaMethods = $user.StrongAuthenticationMethods.MethodType
+
+    # Crear un objeto personalizado para el usuario actual
+    $userObject = [PSCustomObject] @{
+        UserPrincipalName = $userPrincipalName
+        MFAStatus = $mfaStatus
+        MFAMethods = $mfaMethods -join ","
+    }
+
+    # Agregar el objeto del usuario al reporte
+    $report += $userObject
+}
+
+# Exportar el reporte a un archivo CSV
+$report | Export-Csv -Path "[RUTA DEL ARCHIVO CSV]" -NoTypeInformation
+```
+Ejemplo de la información que va a generar el script
+```
+"UserPrincipalName","MFAStatus","MFAMethods"
+"Hood@M365x33494672.OnMicrosoft.com","Disabled",""
+"Contoso@M365x33494672.onmicrosoft.com","Disabled",""
+```
