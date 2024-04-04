@@ -2,7 +2,7 @@ Con este script podrás obtener un reporte del último inicio de sesión de cada
 
 El script requiere de un archivo de texto en donde se obtiene el nombre descriptivo del plan de licencia. [DESCARGALO!](https://github.com/ESabanitas/PowerShell/blob/Principal/LicenseFriendlyName.txt)
 
-Una vez que ejecutes el script este te generara un archivo con el nombre LastLogonTimeReport_2024-Jun-20-Tue 05-59-05 PM.csv, este nombre lo puedes adaptar a tus necesidades.
+Una vez que ejecutes el script este te generara un archivo con el nombre LastLogonTimeReport_2024-Jun-20-Tue 05-59-05 PM.csv, este nombre lo puedes adaptar a tus necesidades. VER EJEMPLO
 
 ***
 
@@ -317,3 +317,8 @@ else
 }
 CloseConnection
 ```
+
+"UserPrincipalName","DisplayName","SigninStatus","LastLogonTime","CreationTime","InactiveDays","MailboxType","AssignedLicenses","Roles"
+"DebraB@M365x33494672.OnMicrosoft.com","Debra Berger","Allowed","6/20/2023 8:12:07 AM","5/24/2023 10:37:10 AM","0","UserMailbox","Enterprise E5 (with Audio Conferencing)","No roles"
+"admin@M365x33494672.onmicrosoft.com","MOD Administrator","Allowed","6/20/2023 11:10:20 AM","5/24/2023 10:27:50 AM","0","UserMailbox","SPE_F1,Enterprise E5 (with Audio Conferencing)","License Administrator,Exchange Administrator,Global Administrator"
+"helpdesk@M365x33494672.onmicrosoft.com","Help Desk","Allowed","6/19/2023 8:55:55 PM","6/19/2023 7:22:15 PM","0","UserMailbox","Enterprise E5 (with Audio Conferencing)","No roles"
