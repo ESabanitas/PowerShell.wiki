@@ -1,6 +1,6 @@
 Con este script podrás obtener un reporte del último inicio de sesión de cada uno de los usuarios creados en el tenant.
 
-El script requiere de un archivo de texto en donde se obtiene el nombre descriptivo del plan de licencia
+El script requiere de un archivo de texto en donde se obtiene el nombre descriptivo del plan de licencia. [DESCARGALO!](https://github.com/ESabanitas/PowerShell/blob/Principal/LicenseFriendlyName.txt)
 
 ***
 
