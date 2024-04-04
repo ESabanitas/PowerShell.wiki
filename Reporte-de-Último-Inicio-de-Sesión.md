@@ -1,5 +1,7 @@
 Con este script podrás obtener un reporte del último inicio de sesión de cada uno de los usuarios creados en el tenant.
 
+El script requiere de un archivo de texto en donde se obtiene el nombre descriptivo del plan de licencia
+
 ***
 
 ```powershell
@@ -222,7 +224,7 @@ Function ProcessMailBox
     $Result | Export-Csv -Path $ExportCSV -Notype -Append
 }
 
-#Get friendly name of license plan from external file
+#Obtener el nombre descriptivo del plan de licencia desde un archivo externo
 try{
     $FriendlyNameHash = Get-Content -Raw -Path .\LicenseFriendlyName.txt -ErrorAction SilentlyContinue -ErrorVariable FileError | ConvertFrom-StringData
     if($FileError -ne $null)
