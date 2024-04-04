@@ -12,6 +12,8 @@
   * [Crear Lista de Distribución](https://github.com/ESabanitas/PowerShell/wiki/Listas-Grupos-de-Distribuci%C3%B3n#crear-lista-de-distribuci%C3%B3n)
 * [Reportes](https://github.com/ESabanitas/PowerShell/wiki/Reportes)
   * [Tamaño de buzón](https://github.com/ESabanitas/PowerShell/wiki/Reportes#obtener-reporte-de-tama%C3%B1o-de-los-buzones)
+  * [MFA](https://github.com/ESabanitas/PowerShell/wiki/Reportes#reporte-de-mfa)
+
 
 
 
