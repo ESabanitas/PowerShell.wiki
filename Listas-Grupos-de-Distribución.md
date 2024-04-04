@@ -4,7 +4,6 @@
 #Conectarte a Exchange Online
 Connect-ExchangeOnline
 
-
 # Establecer la ruta al archivo CSV
 $csvPath = "C:\O365App\altald\Alta LD.csv"
 
