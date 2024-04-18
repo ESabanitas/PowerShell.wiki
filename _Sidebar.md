@@ -17,6 +17,6 @@
   * [Roles de Administrador](https://github.com/ESabanitas/PowerShell/wiki/Reportes#reporte-de-roles-de-administrador)
   * [Último Inicio de Sesión](https://github.com/ESabanitas/PowerShell/wiki/Reporte-de-%C3%9Altimo-Inicio-de-Sesi%C3%B3n)
 * [Teams](https://github.com/ESabanitas/PowerShell/wiki/Reportes)
-  * [Tamaño de buzón](https://github.com/ESabanitas/PowerShell/wiki/Reportes#obtener-reporte-de-duraci%C3%B1on-de-los-llamadas)
+  * [Tamaño de buzón]
 ***
 * [Comandos mas usados](https://github.com/ESabanitas/PowerShell/wiki/Comandos-mas-usados)
