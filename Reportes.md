@@ -468,5 +468,10 @@ $reportData | Export-Csv -Path $reportPath -NoTypeInformation
 # Desconectarse de Microsoft Teams
 Disconnect-MicrosoftTeams
 
+```
+
+Ejemplo de la información que va a generar el script
+```
+Falta poner Ejemplo
 
 ```
