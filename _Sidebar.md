@@ -20,7 +20,7 @@
   * [Duración de llamada]
   * [Información de uso de los equipos](https://github.com/ESabanitas/PowerShell/wiki/Reportes#obtener-informaci%C3%B3n-de-uso-de-los-equipos)
   * [Reporte duración Teams](https://github.com/ESabanitas/PowerShell/wiki/Reportes#reporte-duraci%C3%B3n-teams)
-  * [Reporte Teams sin dueño]()
+  * [Reporte Teams sin dueño](https://github.com/ESabanitas/PowerShell/wiki/Reportes#reporte-teams-sin-due%C3%B1o)
 
 ***
 * [Comandos mas usados](https://github.com/ESabanitas/PowerShell/wiki/Comandos-mas-usados)
