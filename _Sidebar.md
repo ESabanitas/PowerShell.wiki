@@ -18,5 +18,7 @@
   * [Último Inicio de Sesión](https://github.com/ESabanitas/PowerShell/wiki/Reporte-de-%C3%9Altimo-Inicio-de-Sesi%C3%B3n)
 * [Teams](https://github.com/ESabanitas/PowerShell/wiki/Reportes)
   * [Duración de llamada]
+  * [Información de uso de los equipos]
+
 ***
 * [Comandos mas usados](https://github.com/ESabanitas/PowerShell/wiki/Comandos-mas-usados)
