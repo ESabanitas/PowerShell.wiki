@@ -437,3 +437,36 @@ else
 Disconnect-MgGraph|Out-Null
 ```
 
+## Obtener información de uso de los equipos
+
+```powershell
+
+# Instalar el módulo de PowerShell de Microsoft Teams si no está instalado
+if (-not (Get-Module -ListAvailable -Name "MicrosoftTeams")) {
+    Install-Module -Name "MicrosoftTeams" -Force
+}
+
+# Conectarse a Microsoft Teams
+Connect-MicrosoftTeams
+
+# Obtener información de uso de los equipos
+$teams = Get-Team
+
+# Crear un objeto personalizado para almacenar la información necesaria
+$reportData = foreach ($team in $teams) {
+    [PSCustomObject]@{
+        Nombre      = $team.DisplayName
+        ID          = $team.GroupId
+        Privacidad  = $team.Visibility
+    }
+}
+
+# Exportar la información a un archivo CSV
+$reportPath = "C:\O365App\reporteteams\reporteteams.csv"
+$reportData | Export-Csv -Path $reportPath -NoTypeInformation
+
+# Desconectarse de Microsoft Teams
+Disconnect-MicrosoftTeams
+
+
+```
