@@ -10,6 +10,7 @@
   * [Eliminación de Contactos](https://github.com/ESabanitas/PowerShell/wiki/Operaciones-con-Contactos#eliminaci%C3%B3n-de-contactos)
 * [Listas/Grupos de Distribución](https://github.com/ESabanitas/PowerShell/wiki/Listas-Grupos-de-Distribuci%C3%B3n)
   * [Crear Lista de Distribución](https://github.com/ESabanitas/PowerShell/wiki/Listas-Grupos-de-Distribuci%C3%B3n#crear-lista-de-distribuci%C3%B3n)
+  * [Crear Grupo con usuarios que tengan un método de autenticación](https://github.com/ESabanitas/PowerShell/wiki/Crear-grupo-con-usuarios-que-tengan-un-m%C3%A9todo-de-MFA)
 * [Reportes](https://github.com/ESabanitas/PowerShell/wiki/Reportes)
   * [Tamaño de buzón](https://github.com/ESabanitas/PowerShell/wiki/Reportes#obtener-reporte-de-tama%C3%B1o-de-los-buzones)
   * [MFA](https://github.com/ESabanitas/PowerShell/wiki/Reportes#reporte-de-mfa)
