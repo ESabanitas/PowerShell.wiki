@@ -26,5 +26,6 @@
   * [Reporte de Usuarios Activos con extensionAttribute2 (Active-Directory)](https://github.com/ESabanitas/PowerShell/wiki/Reporte-de-Usuarios-Activos-con-extensionAttribute2-(Active-Directory))
   * [Crear Grupo con usuarios que tengan un método de autenticación](https://github.com/ESabanitas/PowerShell/wiki/Crear-grupo-con-usuarios-que-tengan-un-m%C3%A9todo-de-MFA)
   * [Crear Grupo con usuarios que tengan un método de autenticación 2.0](https://github.com/ESabanitas/PowerShell/wiki/Sincronizaci%C3%B3n-de-usuarios-con-MFA-a-grupo-est%C3%A1tico-(Microsoft-Entra-ID))
+  * [Bloqueos de Cuenta (Evento-4740) en Active Directory](https://github.com/ESabanitas/PowerShell/wiki/Bloqueos-de-Cuenta-(Evento-4740)-en-Active-Directory)
 ***
 * [Comandos mas usados](https://github.com/ESabanitas/PowerShell/wiki/Comandos-mas-usados)
