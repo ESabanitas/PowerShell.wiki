@@ -21,7 +21,7 @@
   * [Información de uso de los equipos](https://github.com/ESabanitas/PowerShell/wiki/Reportes#obtener-informaci%C3%B3n-de-uso-de-los-equipos)
   * [Reporte duración Teams](https://github.com/ESabanitas/PowerShell/wiki/Reportes#reporte-duraci%C3%B3n-teams)
   * [Reporte Teams sin dueño](https://github.com/ESabanitas/PowerShell/wiki/Reportes#reporte-teams-sin-due%C3%B1o)
-* [Directorio Activo]
+* Directorio Activo
   * [Analisis de bloqueo de cuenta en Active Directory](https://github.com/ESabanitas/PowerShell/wiki/An%C3%A1lisis-de-Bloqueo-de-Cuenta-en-Active-Directory)
   * [Reporte de Usuarios Activos con extensionAttribute2 (Active-Directory)](https://github.com/ESabanitas/PowerShell/wiki/Reporte-de-Usuarios-Activos-con-extensionAttribute2-(Active-Directory))
   * [Crear Grupo con usuarios que tengan un método de autenticación](https://github.com/ESabanitas/PowerShell/wiki/Crear-grupo-con-usuarios-que-tengan-un-m%C3%A9todo-de-MFA)
