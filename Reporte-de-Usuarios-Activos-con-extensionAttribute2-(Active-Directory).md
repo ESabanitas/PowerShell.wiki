@@ -28,8 +28,6 @@ Antes de ejecutar el script, asegúrate de cumplir con los siguientes requisitos
 - Módulo **ActiveDirectory**
 - Permisos de lectura sobre los usuarios de Active Directory
 
-### Validar módulo Active Directory
-
 ```powershell
 # Obtener el módulo de Active Directory
 Get-Module -ListAvailable ActiveDirectory
