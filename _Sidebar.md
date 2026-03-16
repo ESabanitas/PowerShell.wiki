@@ -28,5 +28,6 @@
   * [Crear Grupo con usuarios que tengan un método de autenticación 2.0](https://github.com/ESabanitas/PowerShell/wiki/Sincronizaci%C3%B3n-de-usuarios-con-MFA-a-grupo-est%C3%A1tico-(Microsoft-Entra-ID))
   * [Bloqueos de Cuenta (Evento-4740) en Active Directory](https://github.com/ESabanitas/PowerShell/wiki/Bloqueos-de-Cuenta-(Evento-4740)-en-Active-Directory)
   * [Cierre de Sesiones RDP de un Usuario en Servidores del Dominio](https://github.com/ESabanitas/PowerShell/wiki/Cierre-de-Sesiones-RDP-de-un-Usuario-en-Servidores-del-Dominio)
+  * [Exportar Usuarios en Riesgo](https://github.com/ESabanitas/PowerShell/wiki/Exportar-Usuarios-en-Riesgo)
 ***
 * [Comandos mas usados](https://github.com/ESabanitas/PowerShell/wiki/Comandos-mas-usados)
